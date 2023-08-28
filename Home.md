@@ -2,14 +2,14 @@ Welcome to the teb_docking_test_sets wiki!
 
 This wiki will have DOCK tutorials!
 
-* Docking BI-2852 (6GJ8) to KRAS G12D (GCP, GTP analog).
+* Docking BI-2852 (PDB ID 6GJ8) to KRAS G12D (GCP cofactor, GTP analog).
     * [[2023.02.24.6GJ8]]
     * [[2023.05.08.6GJ8_dimer]]
     * [[2023.05.08.6GJ8_ChemGrid_Score]]
 
-* Docking MRTX-1133 (7RPZ) to KRAS G12D (GDP).
+* Docking MRTX-1133 (PDB ID 7RPZ) to KRAS G12D (GDP cofactor).
     * [[2023.02.24.7RPZ]]
 
-* Docking Sotorasib (6OIM) to KRAS G12C (GDP).
+* Docking Sotorasib (PDB ID 6OIM) to KRAS G12C (GDP cofactor).
     * [[2023.04.11.6OIM]]
     * [[2023.05.08.6OIM_covalent]]
