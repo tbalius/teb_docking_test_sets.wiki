@@ -2,7 +2,7 @@ Welcome to the teb_docking_test_sets wiki!
 
 This wiki will have DOCK tutorials!
 
-* Docking BI-2852 (6GJ8) to KRAS G12D (GCP, a GTP analog).
+* Docking BI-2852 (6GJ8) to KRAS G12D (GCP, GTP analog).
     * [[2023.02.24.6GJ8]]
     * [[2023.05.08.6GJ8_dimer]]
     * [[2023.05.08.6GJ8_ChemGrid_Score]]
