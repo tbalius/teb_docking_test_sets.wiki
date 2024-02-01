@@ -13,3 +13,7 @@ This wiki will have DOCK tutorials!
 * Docking Sotorasib (PDB ID 6OIM) to KRAS G12C (GDP cofactor).
     * [[2023.04.11.6OIM]]
     * [[2023.05.08.6OIM_covalent]]
+
+* Docking with receptor desolvation using GIST and 3D-RISM.
+    * [[2024.02.01.6GJ8_rec_desolv]]
+    * [[2024.02.01.7RPZ_rec_desolv]]
