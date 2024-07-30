@@ -17,3 +17,5 @@ This wiki will have DOCK tutorials!
 * Docking with receptor desolvation using GIST and 3D-RISM.
     * [[2024.02.01.6GJ8_rec_desolv]]
     * [[2024.02.01.7RPZ_rec_desolv]]
+* Macrocycle docking tutorials (using developmental version of DOCK).  
+    * [[2024.07.30.8JJS_Macrocycle]]
