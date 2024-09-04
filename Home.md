@@ -19,3 +19,5 @@ This wiki will have DOCK tutorials!
     * [[2024.02.01.7RPZ_rec_desolv]]
 * Macrocycle docking tutorials (using developmental version of DOCK).  
     * [[2024.07.30.8JJS_Macrocycle]]
+* Tutorial on using DOCK 6 Chimera X plugin
+    * [[2024.09.04.6GJ8_DOCK_6_Chimera_X_plugin]]
