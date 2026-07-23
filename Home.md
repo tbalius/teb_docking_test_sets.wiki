@@ -23,4 +23,4 @@ This wiki will have DOCK tutorials!
     * [[2024.07.30.8JJS_Macrocycle]]
 * Tutorial on using DOCK 6 Chimera X plugin
     * [[2024.09.04.6GJ8_DOCK_6_Chimera_X_plugin]]
-    * [[2026.07.23.6UT0_DOCK_6_Chimera_X_plugin]]
+    * [[2026.07.23.6UT0_DOCK_6_covalent_Chimera_X_plugin]]
